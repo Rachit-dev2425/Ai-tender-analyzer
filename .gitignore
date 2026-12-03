@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+*.faiss
+.DS_Store
+sample_documents/*.pdf
+!sample_documents/sample_tender_synthetic.pdf
+!sample_documents/.gitkeep
